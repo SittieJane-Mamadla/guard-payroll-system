@@ -1,0 +1,28 @@
+# Test Cases: Security Guard Attendance and Salary System
+
+**Student:** Sittie Jane Mamadla
+**Subject:** CS 26
+**Date:** December 13, 2026
+
+These tests were run by hand in the program window, starting with the sample data. All 18 passed.
+
+| ID | Scenario | Actual result | Status |
+|---|---|---|---|
+| TC01 | Sample payslip for Juan | 18.00 hours, gross 1850.00, net 1674.25 | Pass |
+| TC02 | Add guard Anna Cruz, Lobby, 105 | Saved with ID 1005 | Pass |
+| TC03 | Comma in name | Comma error shown | Pass |
+| TC04 | Rate `10yu` | Rate must be a number | Pass |
+| TC05 | Rate `0` | Rate must be greater than 0 | Pass |
+| TC06 | December 13, 08:00–18:30 | 8 regular, 2.5 overtime, gross 1112.50, net 1006.82 | Pass |
+| TC07 | Same date again | Duplicate shift error | Pass |
+| TC08 | 16:00–08:00 | Time out must be later than time in | Pass |
+| TC09 | Time in `8:00` | HH:MM format error | Pass |
+| TC10 | February 2026 day list | Stops at 28 | Pass |
+| TC11 | Update shift to 08:00–16:00 | 8 hours, gross 800.00, net 724.00 | Pass |
+| TC12 | Delete shift | Row removed, totals 0 | Pass |
+| TC13 | Change Juan's post to Park | Post shows Park | Pass |
+| TC14 | Import with no `guards.txt` | Not found pop-up | Pass |
+| TC15 | Import one good and one bad line | Added 1, skipped 1 | Pass |
+| TC16 | Export and open report (sample shifts) | 34.00 hours, gross 3525.00, net 3190.12 | Pass |
+| TC17 | Saved data | Changed post and shifts still there | Pass |
+| TC18 | Delete guard Anna Cruz | Removed from the list | Pass |
